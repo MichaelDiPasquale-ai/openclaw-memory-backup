@@ -1,0 +1,53 @@
+agent:
+  timeout: 1800000
+
+browser:
+  actionTimeout: 20000
+  navigationTimeout: 45000
+
+security:
+  approval_required: true
+  require_confirmation_for:
+    - email_send
+    - message_send
+    - api_post
+    - file_delete
+    - file_move
+    - system_command
+    - browser_submit
+
+actions:
+  send_messages: false
+  send_emails: false
+  external_post: false
+
+channels:
+  telegram:
+    enabled: true
+    allowFrom:
+      - 1967008502
+    groupAllowFrom:
+      - 1967008502
+  imessage:
+    enabled: false
+
+logging:
+  audit_log: true
+  log_commands: true
+
+gateway:
+  bind: 127.0.0.1
+  trustedProxies: []
+
+permissions:
+  allow_banking: false
+  allow_financial_access: false
+  allow_payments: false
+  allow_accounting: false
+
+integrations:
+  monday:
+    enabled: true
+    api_key_env: MONDAY_API_KEY
+    base_url: https://api.monday.com/v2
+

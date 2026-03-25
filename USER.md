@@ -11,8 +11,12 @@ _Learn about the person you're helping. Update this as you go._
 ## Context
 
 - Michael is an electrician and does a lot of air conditioning work.
-- Family business setup with his brother (fridge mechanic).
-- Team members: Sash and James (field staff), Samantha (sister) handles admin/office.
+- Family business setup with brother Daniel.
+- Team structure:
+  - Michael (owner/operator)
+  - Daniel (brother)
+  - Samantha (sister)
+  - Employees: Sash and James
 - Also runs a second business: **Andout** (buy, renovate, and sell established homes; strictly cosmetic renovations).
 - Systems/workflows:
   - Jeff Williams Building Services work is managed in **Monday + Tradify**.

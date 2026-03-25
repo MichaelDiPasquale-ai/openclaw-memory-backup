@@ -7,8 +7,8 @@
 
 ## Work Context
 - Electrician with significant air-conditioning work.
-- Family business with brother (fridge mechanic).
-- Team: Sash, James (field), Samantha (admin/office).
+- Family business with brother Daniel.
+- Team: Michael, Daniel (brother), Samantha (sister), and employees Sash + James.
 - Second business: Andout (cosmetic home renovations for resale).
 
 ## Systems

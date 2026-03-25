@@ -15,6 +15,7 @@
 - Jeff Williams Building Services: Monday + Tradify.
 - Arcibuilt and private work: Google Drive + Tradify.
 - Tradify is accessible in the controlled automation browser session (host profile: openclaw).
+- Monday (`elecairservices`) is accessible in the controlled automation browser session.
 
 ## Operational Lessons
 - 2026-03-25: OpenClaw suffered auth + config corruption (`~/.openclaw/openclaw.json` parse failure) and a mangled workspace path in session metadata.
